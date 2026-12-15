@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T05:30:09.619796Z",
+  "_captured_run_id": "r_d9ba5a0cf1774e0ca630cde8ec19e5f2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Format I94CNTYL has been output.",
+    "NOTE: Format $I94PRTL has been output.",
+    "NOTE: Format I94MODEL has been output.",
+    "NOTE: Format I94ADDRL has been output."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

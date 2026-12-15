@@ -1,0 +1,9 @@
+                                                   The Jenner System              05:29 Tuesday, December 15, 2026     1
+
+    Obs                                                       i94cit    i94port                   i94mode    i94addr
+
+     1                                                         JAPAN    HONOLULU, HI                 Air       HI
+     2     MEXICO Air Sea, and Not Reported (I-94, no land arrivals)    MCALLEN, TX                  Air       TX
+     3                                                    CHINA, PRC    ANCHORAGE, AK                Sea       AK
+     4                                                    ARGENTINA     FAIRBANKS, AK               Land       ZZ
+
